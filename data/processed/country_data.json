@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T13:48:52.085354Z",
+  "generated_at": "2026-12-23T13:30:41.364253Z",
   "brent_price": 83.33,
   "brent_baseline": 70.0,
   "oil_change_pct": 19.0,
@@ -48,7 +48,7 @@
       "severity": "critical",
       "ffShare": 48,
       "fuelUp": 9.2,
-      "currencyChg": -1.5,
+      "currencyChg": -2.0,
       "householdCost": 681
     },
     {
@@ -62,7 +62,7 @@
       "severity": "high",
       "ffShare": 22,
       "fuelUp": 7.4,
-      "currencyChg": -3.4,
+      "currencyChg": -3.5,
       "householdCost": 944
     },
     {
@@ -132,7 +132,7 @@
       "severity": "low",
       "ffShare": 17,
       "fuelUp": 5.3,
-      "currencyChg": -5.4,
+      "currencyChg": -4.9,
       "householdCost": 617
     },
     {
@@ -146,7 +146,7 @@
       "severity": "moderate",
       "ffShare": 19,
       "fuelUp": 6.6,
-      "currencyChg": -9.6,
+      "currencyChg": -9.4,
       "householdCost": 840
     },
     {
@@ -160,7 +160,7 @@
       "severity": "critical",
       "ffShare": 24,
       "fuelUp": 7.9,
-      "currencyChg": 6.9,
+      "currencyChg": 6.5,
       "householdCost": 1331
     },
     {
@@ -188,7 +188,7 @@
       "severity": "moderate",
       "ffShare": 38,
       "fuelUp": 5.3,
-      "currencyChg": -16.3,
+      "currencyChg": -16.6,
       "householdCost": 883
     },
     {
@@ -202,7 +202,7 @@
       "severity": "high",
       "ffShare": 50,
       "fuelUp": 7.4,
-      "currencyChg": -9.4,
+      "currencyChg": -9.7,
       "householdCost": 955
     },
     {
@@ -258,7 +258,7 @@
       "severity": "high",
       "ffShare": 42,
       "fuelUp": 8.4,
-      "currencyChg": -11.6,
+      "currencyChg": -12.4,
       "householdCost": 952
     },
     {
@@ -315,7 +315,7 @@
       "severity": "critical",
       "ffShare": 22,
       "fuelUp": 10.0,
-      "currencyChg": -6.7,
+      "currencyChg": -7.5,
       "householdCost": 1338,
       "participant": true
     },
