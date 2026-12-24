@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-23T13:30:41.364253Z",
-  "brent_price": 83.33,
+  "generated_at": "2026-12-24T13:38:18.950184Z",
+  "brent_price": 93.05,
   "brent_baseline": 70.0,
-  "oil_change_pct": 19.0,
+  "oil_change_pct": 32.9,
   "summary": {
     "total_countries": 29,
     "critical_countries": 13,
@@ -19,9 +19,9 @@
       "foodUp": 8,
       "severity": "high",
       "ffShare": 18,
-      "fuelUp": 7.9,
+      "fuelUp": 13.6,
       "currencyChg": -0.0,
-      "householdCost": 1093
+      "householdCost": 1406
     },
     {
       "country": "China",
@@ -33,9 +33,9 @@
       "foodUp": 12,
       "severity": "high",
       "ffShare": 36,
-      "fuelUp": 5.8,
+      "fuelUp": 10.0,
       "currencyChg": 2.2,
-      "householdCost": 802
+      "householdCost": 943
     },
     {
       "country": "India",
@@ -47,9 +47,9 @@
       "foodUp": 18,
       "severity": "critical",
       "ffShare": 48,
-      "fuelUp": 9.2,
-      "currencyChg": -2.0,
-      "householdCost": 681
+      "fuelUp": 15.9,
+      "currencyChg": -2.1,
+      "householdCost": 807
     },
     {
       "country": "Japan",
@@ -61,9 +61,9 @@
       "foodUp": 10,
       "severity": "high",
       "ffShare": 22,
-      "fuelUp": 7.4,
+      "fuelUp": 12.7,
       "currencyChg": -3.5,
-      "householdCost": 944
+      "householdCost": 1168
     },
     {
       "country": "Germany",
@@ -75,9 +75,9 @@
       "foodUp": 14,
       "severity": "high",
       "ffShare": 20,
-      "fuelUp": 8.4,
+      "fuelUp": 14.5,
       "currencyChg": 0.0,
-      "householdCost": 1486
+      "householdCost": 1795
     },
     {
       "country": "United Kingdom",
@@ -89,9 +89,9 @@
       "foodUp": 11,
       "severity": "high",
       "ffShare": 19,
-      "fuelUp": 6.8,
-      "currencyChg": -5.7,
-      "householdCost": 988
+      "fuelUp": 11.8,
+      "currencyChg": -5.9,
+      "householdCost": 1200
     },
     {
       "country": "France",
@@ -103,9 +103,9 @@
       "foodUp": 10,
       "severity": "moderate",
       "ffShare": 21,
-      "fuelUp": 6.3,
+      "fuelUp": 10.9,
       "currencyChg": 0.0,
-      "householdCost": 1011
+      "householdCost": 1229
     },
     {
       "country": "Brazil",
@@ -117,9 +117,9 @@
       "foodUp": 9,
       "severity": "moderate",
       "ffShare": 35,
-      "fuelUp": 4.7,
-      "currencyChg": -10.5,
-      "householdCost": 476
+      "fuelUp": 8.2,
+      "currencyChg": -10.0,
+      "householdCost": 568
     },
     {
       "country": "Canada",
@@ -131,9 +131,9 @@
       "foodUp": 7,
       "severity": "low",
       "ffShare": 17,
-      "fuelUp": 5.3,
-      "currencyChg": -4.9,
-      "householdCost": 617
+      "fuelUp": 9.1,
+      "currencyChg": -5.1,
+      "householdCost": 765
     },
     {
       "country": "Australia",
@@ -145,9 +145,9 @@
       "foodUp": 8,
       "severity": "moderate",
       "ffShare": 19,
-      "fuelUp": 6.6,
+      "fuelUp": 11.3,
       "currencyChg": -9.4,
-      "householdCost": 840
+      "householdCost": 1052
     },
     {
       "country": "South Korea",
@@ -159,9 +159,9 @@
       "foodUp": 13,
       "severity": "critical",
       "ffShare": 24,
-      "fuelUp": 7.9,
+      "fuelUp": 13.6,
       "currencyChg": 6.5,
-      "householdCost": 1331
+      "householdCost": 1608
     },
     {
       "country": "Italy",
@@ -173,9 +173,9 @@
       "foodUp": 12,
       "severity": "high",
       "ffShare": 23,
-      "fuelUp": 7.6,
+      "fuelUp": 13.2,
       "currencyChg": 0.0,
-      "householdCost": 1204
+      "householdCost": 1467
     },
     {
       "country": "Mexico",
@@ -187,9 +187,9 @@
       "foodUp": 14,
       "severity": "moderate",
       "ffShare": 38,
-      "fuelUp": 5.3,
-      "currencyChg": -16.6,
-      "householdCost": 883
+      "fuelUp": 9.1,
+      "currencyChg": -16.7,
+      "householdCost": 1011
     },
     {
       "country": "Indonesia",
@@ -201,9 +201,9 @@
       "foodUp": 16,
       "severity": "high",
       "ffShare": 50,
-      "fuelUp": 7.4,
+      "fuelUp": 12.7,
       "currencyChg": -9.7,
-      "householdCost": 955
+      "householdCost": 1116
     },
     {
       "country": "Turkey",
@@ -215,9 +215,9 @@
       "foodUp": 22,
       "severity": "critical",
       "ffShare": 37,
-      "fuelUp": 10.5,
+      "fuelUp": 18.1,
       "currencyChg": -17.2,
-      "householdCost": 2472
+      "householdCost": 2904
     },
     {
       "country": "Saudi Arabia",
@@ -229,9 +229,9 @@
       "foodUp": 20,
       "severity": "critical",
       "ffShare": 25,
-      "fuelUp": 2.6,
+      "fuelUp": 4.5,
       "currencyChg": 0.1,
-      "householdCost": 1927
+      "householdCost": 2039
     },
     {
       "country": "Argentina",
@@ -243,9 +243,9 @@
       "foodUp": 25,
       "severity": "high",
       "ffShare": 40,
-      "fuelUp": 9.2,
+      "fuelUp": 15.9,
       "currencyChg": 0.5,
-      "householdCost": 2025
+      "householdCost": 2315
     },
     {
       "country": "South Africa",
@@ -257,9 +257,9 @@
       "foodUp": 18,
       "severity": "high",
       "ffShare": 42,
-      "fuelUp": 8.4,
-      "currencyChg": -12.4,
-      "householdCost": 952
+      "fuelUp": 14.5,
+      "currencyChg": -11.9,
+      "householdCost": 1116
     },
     {
       "country": "Russia",
@@ -271,9 +271,9 @@
       "foodUp": 6,
       "severity": "low",
       "ffShare": 33,
-      "fuelUp": 2.1,
+      "fuelUp": 3.6,
       "currencyChg": -4.6,
-      "householdCost": 533
+      "householdCost": 605
     },
     {
       "country": "European Union",
@@ -285,9 +285,9 @@
       "foodUp": 12,
       "severity": "high",
       "ffShare": 22,
-      "fuelUp": 7.4,
+      "fuelUp": 12.7,
       "currencyChg": 0.0,
-      "householdCost": 1129
+      "householdCost": 1364
     },
     {
       "country": "Iran",
@@ -299,9 +299,9 @@
       "foodUp": 60,
       "severity": "critical",
       "ffShare": 55,
-      "fuelUp": 22.3,
+      "fuelUp": 38.6,
       "currencyChg": -45.0,
-      "householdCost": 4151,
+      "householdCost": 4753,
       "participant": true
     },
     {
@@ -314,9 +314,9 @@
       "foodUp": 15,
       "severity": "critical",
       "ffShare": 22,
-      "fuelUp": 10.0,
-      "currencyChg": -7.5,
-      "householdCost": 1338,
+      "fuelUp": 17.3,
+      "currencyChg": -6.2,
+      "householdCost": 1639,
       "participant": true
     },
     {
@@ -329,9 +329,9 @@
       "foodUp": 45,
       "severity": "critical",
       "ffShare": 52,
-      "fuelUp": 14.4,
+      "fuelUp": 25.0,
       "currencyChg": -0.0,
-      "householdCost": 2129,
+      "householdCost": 2405,
       "participant": true
     },
     {
@@ -344,9 +344,9 @@
       "foodUp": 25,
       "severity": "critical",
       "ffShare": 20,
-      "fuelUp": 3.1,
+      "fuelUp": 5.4,
       "currencyChg": -0.0,
-      "householdCost": 3664,
+      "householdCost": 3871,
       "participant": true
     },
     {
@@ -359,9 +359,9 @@
       "foodUp": 28,
       "severity": "critical",
       "ffShare": 24,
-      "fuelUp": 3.9,
+      "fuelUp": 6.8,
       "currencyChg": 0.0,
-      "householdCost": 2331,
+      "householdCost": 2478,
       "participant": true
     },
     {
@@ -374,9 +374,9 @@
       "foodUp": 22,
       "severity": "critical",
       "ffShare": 19,
-      "fuelUp": 2.6,
+      "fuelUp": 4.5,
       "currencyChg": 0.0,
-      "householdCost": 2127,
+      "householdCost": 2240,
       "participant": true
     },
     {
@@ -389,9 +389,9 @@
       "foodUp": 55,
       "severity": "critical",
       "ffShare": 58,
-      "fuelUp": 23.6,
+      "fuelUp": 40.8,
       "currencyChg": -18.0,
-      "householdCost": 3495,
+      "householdCost": 4062,
       "participant": true
     },
     {
@@ -404,9 +404,9 @@
       "foodUp": 65,
       "severity": "critical",
       "ffShare": 65,
-      "fuelUp": 24.9,
+      "fuelUp": 43.1,
       "currencyChg": -22.0,
-      "householdCost": 1146,
+      "householdCost": 1316,
       "participant": true
     },
     {
@@ -419,9 +419,9 @@
       "foodUp": 50,
       "severity": "critical",
       "ffShare": 62,
-      "fuelUp": 21.0,
+      "fuelUp": 36.3,
       "currencyChg": -15.0,
-      "householdCost": 429,
+      "householdCost": 497,
       "participant": true
     }
   ]
