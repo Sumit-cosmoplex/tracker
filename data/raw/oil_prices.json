@@ -1,6 +1,6 @@
 {
   "brent_usd": 93.05,
-  "date": "2026-12-22",
-  "source": "EIA/RBRTE",
-  "fetched_at": "2026-12-29T14:51:30.137988Z"
+  "date": "2026-12-29",
+  "source": "FROZEN \u2014 API fetch failed or failed sanity check; using previous day",
+  "fetched_at": "2026-12-30T13:59:11.638914Z"
 }
